@@ -1,11 +1,11 @@
 class Souffleur < Formula
   desc "CLI tool for audio recording and transcription"
   homepage "https://github.com/bog-dance/souffleur"
-  version "1.7.5"
+  version "1.7.6"
 
   on_arm do
-    url "https://github.com/bog-dance/souffleur/releases/download/v1.7.5/souffleur-1.7.5.tar.gz"
-    sha256 "99b16d89328372dc087ea5697d53c733855642ba865f2292a7f8c1d797babcb6"
+    url "https://github.com/bog-dance/souffleur/releases/download/v1.7.6/souffleur-1.7.6.tar.gz"
+    sha256 "769ce8377a7671caa37a2ded23aadcd7c3deec0c77bcbda3ed307c1f4a25f240"
   end
 
   def install
