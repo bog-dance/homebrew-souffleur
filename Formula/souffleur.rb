@@ -2,6 +2,7 @@ class Souffleur < Formula
   desc "CLI tool for audio recording and transcription"
   homepage "https://github.com/bog-dance/souffleur"
   version "1.8.3"
+  license "MIT"
 
   on_arm do
     url "https://github.com/bog-dance/souffleur/releases/download/v1.8.3/souffleur-1.8.3.tar.gz"
